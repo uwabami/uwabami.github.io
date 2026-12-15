@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="" data-theme="light">
+<html lang="ja" data-theme="light">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -7,7 +7,6 @@
     <!-- end: check google site verification -->
     <meta name="author" content="Youhei SASAKI">
     <!-- end: title font preload -->
-    <!-- end: alternate -->
     <!-- stylesheet handling -->
     <style>/*!
  * Pico CSS ✨ v2.1.1 (https://picocss.com)
@@ -21,18 +20,18 @@
 <meta property="og:url" content="https://uwabami.github.io/cc-env/InteloneAPI.html">
 <meta property="og:title" content="Intel oneAPI でのお仕事環境の構築">
 <meta name="author" content="Youhei SASAKI">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="ja">
 <meta property="og:site_name" content="Youhei SASAKI’s official site">
 <meta property="og:image" content="https://uwabami.github.io/assets/img/eyecatch_1600x900.png">
 <meta property="og:type" content="article">
-<meta property="article:published_time" content="2021-10-07T17:39:57+09:00">
+<meta property="article:published_time" content="2026-12-15T11:10:21+09:00">
 <meta name="twitter:card" content="summary">
 <meta property="twitter:image" content="https://uwabami.github.io/assets/img/eyecatch_1600x900.png">
 <meta property="twitter:title" content="Intel oneAPI でのお仕事環境の構築">
 <meta name="twitter:site" content="@uwabami_frozen">
 <meta name="twitter:creator" content="@Youhei SASAKI">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Youhei SASAKI","url":"https://uwabami.github.io/"},"dateModified":"2021-10-07T17:39:57+09:00","datePublished":"2021-10-07T17:39:57+09:00","headline":"Intel oneAPI でのお仕事環境の構築","image":"https://uwabami.github.io/assets/img/eyecatch_1600x900.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://uwabami.github.io/cc-env/InteloneAPI.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://uwabami.github.io/assets/img/eyecatch_1600x900.png"},"name":"Youhei SASAKI"},"url":"https://uwabami.github.io/cc-env/InteloneAPI.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Youhei SASAKI","url":"https://uwabami.github.io/"},"dateModified":"2026-12-15T11:10:21+09:00","datePublished":"2026-12-15T11:10:21+09:00","headline":"Intel oneAPI でのお仕事環境の構築","image":"https://uwabami.github.io/assets/img/eyecatch_1600x900.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://uwabami.github.io/cc-env/InteloneAPI.html"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://uwabami.github.io/assets/img/eyecatch_1600x900.png"},"name":"Youhei SASAKI"},"url":"https://uwabami.github.io/cc-env/InteloneAPI.html"}</script>
 <!-- End Jekyll SEO tag -->
     <!-- end jekyll seo -->
     <link rel="icon" type="image/x-icon" href="https://uwabami.github.io/assets/img/favicon.ico">
@@ -48,7 +47,7 @@
 <nav>
   <ul>
     <li>
-      <a href="/index.en.html">
+      <a href="/index.html">
         <img src="/assets/img/top.webp"
              alt="About" width="20" height="20"
              id="top">
@@ -58,16 +57,31 @@
   <input class="menu-btn" type="checkbox" id="menu-btn">
   <label class="menu-icon" for="menu-btn"><span></span></label>
   <ul class="menu">
-    
+    <!-- lang ja -->
     <li>
-      <a href="/research/index.en.html">
+      <a href="/research/index.html">
         Research
       </a>
     </li>
     <li>
-      <a href="/software/index.en.html">
-        Repository
-      </a>
+      <details class="dropdown">
+        <summary> Software</summary>
+        <ul dir="rtl">
+          <li>
+            <a href="/software/index.html">
+              Repository
+            </a>
+          </li>
+          <li>
+            <a href="/cc-env/index.html">
+              Comp. Memo
+            </a>
+          </li>
+        </ul>
+      </details>
+    </li>
+    <li>
+      <a href="https://uwabami.junkhub.org/log">blog</a>
     </li>
     
     <li>
@@ -87,7 +101,7 @@
         <ul>
           <!-- create crumbs -->
           <li>
-            <a href="/index.en.html">
+            <a href="/index.html">
               Top
             </a>
           </li>
@@ -102,25 +116,8 @@
         <div class="content">
           <h1 class="page-title">Intel oneAPI でのお仕事環境の構築</h1>
           <hr>
-<nav id="table-of-contents" role="doc-toc">
-<h2>Table of Contents</h2>
-<div id="text-table-of-contents" role="doc-toc">
-<ul>
-<li>
-<a href="#orga431cbe7">始めに</a>
-<ul>
-<li><a href="#orgb2dc6604">導入と設定</a></li>
-<li><a href="#org4c224bed">NetCDF</a></li>
-<li><a href="#orgc15a8fa6">gtool5</a></li>
-<li><a href="#org667b1d64">SPML: v0.8.0</a></li>
-<li><a href="#orgb7f9c663"><span class="todo TODO">TODO</span> SPML: v2 (Git HEAD)</a></li>
-</ul>
-</li>
-</ul>
-</div>
-</nav>
 <p>
-Related <a href="https://uwabami.github.io/cc-env/index.html">Index</a> <a href="index.html#orge0707863">Debian</a>
+Related <a href="https://uwabami.github.io/cc-env/index.html">Index</a> <a href="https://uwabami.github.io/cc-env/index.html#orge0707863">Debian</a>
 </p>
 <div>
 <h2 id="orga431cbe7">始めに</h2>
@@ -133,8 +130,333 @@ HPC 環境で Intel Compiler を使うことも多いので, テストに使う�
 </p>
 </div>
 <div>
-<h3 id="orgb2dc6604">導入と設定</h3>
-<div class="outline-text-3" id="text-orgb2dc6604">
+<h3 id="org4c224bed">NetCDF</h3>
+<div class="outline-text-3" id="text-org4c224bed">
+<p>
+依存するモノが多くてなかなか大変.
+</p>
+
+<p>
+圧縮に <del>szip</del> libaec, zlib, 仮想の I/O に HDF5, その上に NetCDF というソフトウェア構造
+この順にインストールしていく.
+</p>
+</div>
+<div>
+<h4 id="org7e100925">szip -&gt; libaec</h4>
+<div class="outline-text-4" id="text-org7e100925">
+<p>
+BSD-2-Clause の szip の互換ソフトウェアとして<a href="https://gitlab.dkrz.de/k202009/libaec">libeac</a>がリリースされている.
+</p>
+<blockquote>
+<p>
+"Please be aware that SZIP compression has been replaced by AEC
+compression as of HDF5-1.10.7. AEC is the open source version of
+SZIP."
+</p>
+<ul class="org-ul">
+<li><a href="https://portal.hdfgroup.org/display/HDF5/Szip+Compression+in+HDF+Products">szip compression in HDF products</a></li>
+</ul>
+</blockquote>
+<p>
+というわけで, libeac を導入する.
+同梱されている <code>INSTALL.md</code> に導入方法があるので,
+基本はこれの通りに.
+</p>
+<figure class="highlight"><pre><code class="language-console" data-lang="console"><span class="go">% sudo apt install gnulib
+% wget https://github.com/Deutsches-Klimarechenzentrum/libaec/releases/download/v1.1.7/libaec-1.1.7.tar.gz
+% tar xvf libaec-1.1.7.tar.gz
+% cd libeac-1.1.7
+% gnulib-tool --import lib-symbol-visibility
+% autoreconf -iv
+% mkdir build
+% cd build
+% CC=icx \
+  CFLGAS="-fPIC -O3 -xHost -ip -qopenmp -fp-model=precise " \
+  ../configure --prefix=/usr/local/intel
+% make
+% make check
+% make install</span></code></pre></figure>
+</div>
+</div>
+<div>
+<h4 id="org8cce54bf">zlib</h4>
+<div class="outline-text-4" id="text-org8cce54bf">
+<figure class="highlight"><pre><code class="language-console" data-lang="console"><span class="go">% wget https://zlib.net/zlib-1.3.2.tar.gz
+% tar xvf zlib-1.3.2.tar.gz
+% cd zlib-1.3.2
+% mkdir build
+% cd build
+% CC=icx \
+  CFLAGS="-fPIC -O3 -xHost -ip -static-intel -qopenmp -fp-model=precise" \
+  ../configure --prefix=/usr/local/intel
+% make -j
+% make test
+% make install</span></code></pre></figure>
+</div>
+</div>
+<div>
+<h4 id="orgfd836615">HDF5</h4>
+<div class="outline-text-4" id="text-orgfd836615">
+<p>
+あいかわらず, ダウンロードリンクは直接叩けないので
+おとなしく Web の URL をポチっとして落としてくる.
+</p>
+
+<p>
+hdf5 v1.12 には以前の版と非互換の変更があるため, 互換APIを有効にしてビルドすることに.
+NetCDF側では<a href="https://github.com/Unidata/netcdf-c/pull/2044">対応済み</a>みたいだけれど, これリリースされてるのかな….
+</p>
+
+<p>
+必要なのは C API だけなので, 素のビルドで OK.
+ビルドもテストもかなり時間がかかるので, 適宜休憩挟みつつ進めると良いかと.
+</p>
+<figure class="highlight"><pre><code class="language-nil" data-lang="nil">% wget https://github.com/HDFGroup/hdf5/releases/download/2.1.1/hdf5-2.1.1.tar.gz</code></pre></figure>
+<pre class="example">
+% tar xvf hdf5-1.12.1.tar.gz
+% cd hdf5-1.12.1
+% mkdir build
+% cd build
+% AR=xiar LD=xild \
+  CXX=icpc \
+  FC=ifort \
+  CC=icc \
+  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  LIBS="-L/usr/local/intel/lib -laec" \
+  ../configure \
+    --prefix=/usr/local/intel \
+    --with-zlib=/usr/local/intel/lib \
+    --with-szlib=/usr/local/intel/lib \
+    --enable-hl \
+    --with-default-api-version=v110
+% make
+% make check
+% make install
+% make check-install
+</pre>
+</div>
+</div>
+<div>
+<h4 id="orgfea0c1d5">NetCDF C</h4>
+<div class="outline-text-4" id="text-orgfea0c1d5">
+<p>
+HDF5 の後に NetCDF C ライブラリを導入
+(OPeNDAP を利用する気は無いので, curl は不要).
+</p>
+
+<p>
+static でビルドする際には
+HDF5 のインストール時に生成された C コンパイラの wrapper である
+<code>h5cc</code> の中身を見て, 設定されているライブラリの情報を適宜
+<code>LIBS</code> に指定すると良い.
+<code>libhdf5.settings</code> の中身も参考になるかと.
+</p>
+
+<p>
+雑にやるなら <code>CC</code> に <code>h5cc</code> を指定する, という方法もあるが,
+今後 <code>nc-config</code> の出力を使って他のライブラリをビルドしたりすることを考えたりすると,
+真面目(?)に configure を走らせた方が良い気がする.
+</p>
+<pre class="example">
+% wget https://github.com/Unidata/netcdf-c/archive/refs/tags/v4.8.1.tar.gz \
+  -O netcdf-c-4.8.1.tar.gz
+% tar xvf netcdf-c-4.8.1.tar.gz
+% cd netcdf-c-4.8.1
+% mkdir build
+% cd build
+% AR=xiar LD=xild \
+  CC=icc
+  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  LIBS="-L/usr/local/intel/lib -lhdf5_hl -lhdf5 -lsz -lz-laec" \
+  ../configure \
+  --prefix=/usr/local/intel \
+  --disable-dap
+% make
+% make check
+% make install
+</pre>
+</div>
+</div>
+<div>
+<h4 id="orgaba91f54">NetCDF Fortran</h4>
+<div class="outline-text-4" id="text-orgaba91f54">
+<p>
+C版同様に LIBS に必要なライブラリを列挙するのを忘れずに.
+</p>
+<pre class="example">
+% wget https://github.com/Unidata/netcdf-fortran/archive/refs/tags/v4.5.3.tar.gz -O netcdf-fortran-4.5.3.tar.gz
+% tar xvf netcdf-fortran-4.5.3.tar.gz
+% cd netcdf-fortran-4.5.3
+% mkdir build
+% cd build
+% AR=xiar LD=xild \
+  CC=icc \
+  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  FC=ifort
+  FCFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  F77=ifort
+  FFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  LIBS="-L/usr/local/intel/lib -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec"
+  ../configure \
+  --prefix=/usr/local/intel \
+  --disable-dap
+% make
+% make check
+% make install
+</pre>
+</div>
+</div>
+</div>
+<div>
+<h3 id="orgc15a8fa6">gtool5</h3>
+<div class="outline-text-3" id="text-orgc15a8fa6">
+</div>
+<div>
+<h4 id="org0e8a1bdc">gtool5: 20160613版</h4>
+<div class="outline-text-4" id="text-org0e8a1bdc">
+<p>
+現在の「安定版」は configure を直す前の版なので,
+一度 configure を走らせた後に手動で <code>Config.mk</code> の修正が必要である.
+</p>
+<pre class="example">
+% wget http://www.gfd-dennou.org/library/gtool/gtool5/gtool5_current.tgz
+% tar xvf gtool5_current.tgz
+% cd gtool5-20160613/
+% AR=xiar LD=xild \
+  FC=mpiifort \
+  SYSFFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  ./configure \
+    --with-netcdff=/usr/local/stow/intel/lib/libnetcdff.so \
+    --with-netcdf=/usr/local/stow/intel/lib/libnetcdf.so \
+    --with-mpiexec=mpiexec
+# Config.mk の修正, 該当行は以下(修正後)
+SYSFFLAGS=-O3 -xHost -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include  -I/opt/intel/oneapi/mpi/2021.4.0//include -I/opt/intel/oneapi/mpi/20
+21.4.0/include
+SYSLDFLAGS=-L/usr/local/intel/lib -L/opt/intel/oneapi/mpi/2021.4.0/lib/release -L/opt/intel/oneapi/mpi/2021.4.0/lib
+SYSLDLIBS=-lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec -lmpifort -lmpi -ldl -lrt -lpthread
+% make
+% make test
+% make test-mpi
+</pre>
+<p>
+そのままコレを使う場合は <code>make install</code> しておく.
+</p>
+</div>
+</div>
+<div>
+<h4 id="org7b600054">gtool5: GIT HEAD</h4>
+<div class="outline-text-4" id="text-org7b600054">
+<p>
+<code>configure</code> 周りを全面的に書き替えているので
+よくある変数を指定するだけで良い.
+</p>
+<figure class="highlight"><pre><code class="language-nil" data-lang="nil">% git clone https://www.gfd-dennou.org/library/gtool/git_repos/gtool5.git
+% cd gtool5
+% git submodule update --init
+% ./autogen.sh
+% mkdir build
+% cd build
+% AR=xiar LD=xild \
+  CPP="gcc -E" \
+  CC=mpiicc \
+  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  FC=mpiifort \
+  FCFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  LIBS="-L/usr/local/intel/lib -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec" \
+  ../configure \
+  --prefix=/usr/local/intel \
+  --with-nf-config=/usr/local/intel/bin/nf-config
+% make
+% make test</code></pre></figure>
+<p>
+こちらを使う場合は <code>make install</code> まで行なう.
+</p>
+</div>
+</div>
+</div>
+<div>
+<h3 id="org667b1d64">SPML: v0.8.0</h3>
+<div class="outline-text-3" id="text-org667b1d64">
+</div>
+<div>
+<h4 id="org25081b44">ISPACK: v1</h4>
+<div class="outline-text-4" id="text-org25081b44">
+<pre class="example">
+% wget https://www.gfd-dennou.org/arch/ispack/ispack-1.0.4.tar.gz
+% tar xvf ispack-1.0.4.tar.gz
+% cd ispack-1.0.4
+% vim Mkinclude    # 以下を修正
+FC              = ifort
+FFLAGS          = -fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise -align array64byte
+MPIFC           = mpiifort
+MPIFFLAGS       = $(FFLAGS)
+CC              = mpiicc
+CFLAGS          = -fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise
+CPPFLAGS        = -DDIRECT -DFORMAT -DIEEE -DASCII -DLEN
+SSE             = avx
+# NVCC          = nvcc
+# NVCFLAGS      = -arch=sm_20 -O3
+% make
+% cp libisp.a /usr/local/intel/lib/
+</pre>
+</div>
+</div>
+<div>
+<h4 id="org7e2953ea">SPML: v0.8.0</h4>
+<div class="outline-text-4" id="text-org7e2953ea">
+<p>
+リリースの tar.gz 生成に利用した環境が古い(libtool が古い)ので,
+そのままでは intel compiler に渡す <code>-rpath</code> のフラグが変になる.
+<code>configure</code> 実行前に <code>autoreconf -fi</code> で <code>configure</code> を生成する必要がある.
+</p>
+<pre class="example">
+% wget https://www.gfd-dennou.org/library/spmodel/spml_current.tar.gz
+% tar xvf spml_current.tar.gz
+% cd spml-0.8.0
+% autoreconf -fi
+% AR=xiar LD=xild CPP="gcc -E" \
+  CC=mpiicc \
+  CFLAGS="-fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
+  FC=mpiifort \
+  FCFLAGS="-fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise -mcmodel=large -align array64byte -I/usr/local/intel/include -I${MKLROOT}/include " \
+  LIBS="-L/usr/local/intel/lib -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec -L${MKLROOT}/lib/intel64 -lmkl_intel_lp64 -lmkl_intel_thread -lmkl_core -lpthread -lifcore" \
+  ../configure \
+  --prefix=/usr/local/intel \
+  --with-ispack=/usr/local/intel/lib/libisp.a \
+  --with-netcdff=/usr/local/intel/lib/libnetcdff.a \
+  --with-netcdf=/usr/local/intel/lib/libnetcdf.a \
+  --with-gtool5=/usr/local/intel/lib/libgtool.a \
+  --with-mpifc=mpiifort \
+  --with-mpiexec=mpiexec \
+  --with-lapack=${MKLROOT}/lib/intel64/libmkl_lapack95_lp64.a
+% make
+% make test
+</pre>
+<p>
+これを使うなら <code>make install</code> する.
+</p>
+</div>
+</div>
+</div>
+<div>
+<h3 id="orgb7f9c663">
+<span class="todo TODO">TODO</span> SPML: v2 (Git HEAD)</h3>
+<div class="outline-text-3" id="text-orgb7f9c663">
+</div>
+<div>
+<h4 id="org7350e806">ISPACK v3</h4>
+<div class="outline-text-4" id="text-org7350e806">
+</div>
+</div>
+</div>
+<div>
+<h3 id="org3549306c">
+<span class="done OBSOLETE">OBSOLETE</span> **</h3>
+<div class="outline-text-3" id="text-org3549306c">
+</div>
+<div>
+<h4 id="orgb2dc6604">導入と設定</h4>
+<div class="outline-text-4" id="text-orgb2dc6604">
 <p>
 この節は趣味の領域(飛ばして OK)
 ビルドしたモノは <code>/usr/local/intel</code> 以下にインストールする予定なので
@@ -148,9 +470,9 @@ HPC 環境で Intel Compiler を使うことも多いので, テストに使う�
 だけは設定しておくと良い.
 </p>
 </div>
-<div>
-<h4 id="orga7eb357b">導入</h4>
-<div class="outline-text-4" id="text-orga7eb357b">
+<ul class="org-ul">
+<li>導入<br>
+<div class="outline-text-5" id="text-orga7eb357b">
 <p>
 apt で導入します.
 </p>
@@ -195,10 +517,9 @@ sudo wget https://repositories.intel.com/graphics/intel-graphics.key \
 なお, このパッケージは削除時に <code>/usr/local/share/pkgconfig</code> を削除します. <del>…雑なパッケージですねぇ.</del>
 </p>
 </div>
-</div>
-<div>
-<h4 id="orgc5739144">設定</h4>
-<div class="outline-text-4" id="text-orgc5739144">
+</li>
+<li>設定<br>
+<div class="outline-text-5" id="text-orgc5739144">
 <p>
 安直に環境設定するなら
 </p>
@@ -604,332 +925,8 @@ unset SETVARS_COMPLETED</span></code></pre></figure>
 公式で切り替え(というか, 汚した環境変数の消去)も提供してくれないモンかねぇ.
 </p>
 </div>
-</div>
-</div>
-<div>
-<h3 id="org4c224bed">NetCDF</h3>
-<div class="outline-text-3" id="text-org4c224bed">
-<p>
-依存するモノが多くてなかなか大変.
-</p>
-
-<p>
-圧縮に <del>szip</del> libaec, zlib, 仮想の I/O に HDF5, その上に NetCDF というソフトウェア構造
-この順にインストールしていく.
-</p>
-</div>
-<div>
-<h4 id="org7e100925">szip -&gt; libaec</h4>
-<div class="outline-text-4" id="text-org7e100925">
-<p>
-BSD-2-Clause の szip の互換ソフトウェアとして<a href="https://gitlab.dkrz.de/k202009/libaec">libeac</a>がリリースされている.
-</p>
-<blockquote>
-<p>
-"Please be aware that SZIP compression has been replaced by AEC
-compression as of HDF5-1.10.7. AEC is the open source version of
-SZIP."
-</p>
-<ul class="org-ul">
-<li><a href="https://portal.hdfgroup.org/display/HDF5/Szip+Compression+in+HDF+Products">szip compression in HDF products</a></li>
+</li>
 </ul>
-</blockquote>
-<p>
-というわけで, libeac を導入する.
-同梱されている <code>INSTALL.md</code> に導入方法があるので,
-基本はこれの通りに.
-</p>
-<pre class="example">
-% sudo apt install gnulib
-% wget https://gitlab.dkrz.de/k202009/libaec/-/archive/v1.0.6/libaec-v1.0.6.tar.gz
-% tar xvf libaec-v1.0.6.tar.gz
-% cd libeac-v1.0.6
-% gnulib-tool --import lib-symbol-visibility
-% autoreconf -iv
-% mkdir build
-% cd build
-% AR=xiar LD=xild \
-  CC=icc \
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large" \
-  ../configure --prefix=/usr/local/intel
-% make
-% make check
-% make install
-</pre>
-</div>
-</div>
-<div>
-<h4 id="org8cce54bf">zlib</h4>
-<div class="outline-text-4" id="text-org8cce54bf">
-<pre class="example">
-% wget https://zlib.net/zlib-1.2.11.tar.gz
-% tar xvf zlib-1.2.11.tar.gz
-% cd zlib-1.2.11
-% mkdir build
-% cd build
-% AR=xiar LD=xild \
-  CC=icc \
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large" \
-  ../configure --prefix=/usr/local/intel
-% make
-% make test
-% make install
-# /usr/local/intel/lib/libz.so* は消しても OK.
-</pre>
-</div>
-</div>
-<div>
-<h4 id="orgfd836615">HDF5</h4>
-<div class="outline-text-4" id="text-orgfd836615">
-<p>
-あいかわらず, ダウンロードリンクは直接叩けないので
-おとなしく Web の URL をポチっとして落としてくる.
-</p>
-
-<p>
-hdf5 v1.12 には以前の版と非互換の変更があるため, 互換APIを有効にしてビルドすることに.
-NetCDF側では<a href="https://github.com/Unidata/netcdf-c/pull/2044">対応済み</a>みたいだけれど, これリリースされてるのかな….
-</p>
-
-<p>
-必要なのは C API だけなので, 素のビルドで OK.
-ビルドもテストもかなり時間がかかるので, 適宜休憩挟みつつ進めると良いかと.
-</p>
-<pre class="example">
-% tar xvf hdf5-1.12.1.tar.gz
-% cd hdf5-1.12.1
-% mkdir build
-% cd build
-% AR=xiar LD=xild \
-  CXX=icpc \
-  FC=ifort \
-  CC=icc \
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  LIBS="-L/usr/local/intel/lib -laec" \
-  ../configure \
-    --prefix=/usr/local/intel \
-    --with-zlib=/usr/local/intel/lib \
-    --with-szlib=/usr/local/intel/lib \
-    --enable-hl \
-    --with-default-api-version=v110
-% make
-% make check
-% make install
-% make check-install
-</pre>
-</div>
-</div>
-<div>
-<h4 id="orgfea0c1d5">NetCDF C</h4>
-<div class="outline-text-4" id="text-orgfea0c1d5">
-<p>
-HDF5 の後に NetCDF C ライブラリを導入
-(OPeNDAP を利用する気は無いので, curl は不要).
-</p>
-
-<p>
-static でビルドする際には
-HDF5 のインストール時に生成された C コンパイラの wrapper である
-<code>h5cc</code> の中身を見て, 設定されているライブラリの情報を適宜
-<code>LIBS</code> に指定すると良い.
-<code>libhdf5.settings</code> の中身も参考になるかと.
-</p>
-
-<p>
-雑にやるなら <code>CC</code> に <code>h5cc</code> を指定する, という方法もあるが,
-今後 <code>nc-config</code> の出力を使って他のライブラリをビルドしたりすることを考えたりすると,
-真面目(?)に configure を走らせた方が良い気がする.
-</p>
-<pre class="example">
-% wget https://github.com/Unidata/netcdf-c/archive/refs/tags/v4.8.1.tar.gz \
-  -O netcdf-c-4.8.1.tar.gz
-% tar xvf netcdf-c-4.8.1.tar.gz
-% cd netcdf-c-4.8.1
-% mkdir build
-% cd build
-% AR=xiar LD=xild \
-  CC=icc
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  LIBS="-L/usr/local/intel/lib -lhdf5_hl -lhdf5 -lsz -lz-laec" \
-  ../configure \
-  --prefix=/usr/local/intel \
-  --disable-dap
-% make
-% make check
-% make install
-</pre>
-</div>
-</div>
-<div>
-<h4 id="orgaba91f54">NetCDF Fortran</h4>
-<div class="outline-text-4" id="text-orgaba91f54">
-<p>
-C版同様に LIBS に必要なライブラリを列挙するのを忘れずに.
-</p>
-<pre class="example">
-% wget https://github.com/Unidata/netcdf-fortran/archive/refs/tags/v4.5.3.tar.gz -O netcdf-fortran-4.5.3.tar.gz
-% tar xvf netcdf-fortran-4.5.3.tar.gz
-% cd netcdf-fortran-4.5.3
-% mkdir build
-% cd build
-% AR=xiar LD=xild \
-  CC=icc \
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  FC=ifort
-  FCFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  F77=ifort
-  FFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  LIBS="-L/usr/local/intel/lib -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec"
-  ../configure \
-  --prefix=/usr/local/intel \
-  --disable-dap
-% make
-% make check
-% make install
-</pre>
-</div>
-</div>
-</div>
-<div>
-<h3 id="orgc15a8fa6">gtool5</h3>
-<div class="outline-text-3" id="text-orgc15a8fa6">
-</div>
-<div>
-<h4 id="org0e8a1bdc">gtool5: 20160613版</h4>
-<div class="outline-text-4" id="text-org0e8a1bdc">
-<p>
-現在の「安定版」は configure を直す前の版なので,
-一度 configure を走らせた後に手動で <code>Config.mk</code> の修正が必要である.
-</p>
-<pre class="example">
-% wget http://www.gfd-dennou.org/library/gtool/gtool5/gtool5_current.tgz
-% tar xvf gtool5_current.tgz
-% cd gtool5-20160613/
-% AR=xiar LD=xild \
-  FC=mpiifort \
-  SYSFFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  ./configure \
-    --with-netcdff=/usr/local/stow/intel/lib/libnetcdff.so \
-    --with-netcdf=/usr/local/stow/intel/lib/libnetcdf.so \
-    --with-mpiexec=mpiexec
-# Config.mk の修正, 該当行は以下(修正後)
-SYSFFLAGS=-O3 -xHost -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include  -I/opt/intel/oneapi/mpi/2021.4.0//include -I/opt/intel/oneapi/mpi/20
-21.4.0/include
-SYSLDFLAGS=-L/usr/local/intel/lib -L/opt/intel/oneapi/mpi/2021.4.0/lib/release -L/opt/intel/oneapi/mpi/2021.4.0/lib
-SYSLDLIBS=-lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec -lmpifort -lmpi -ldl -lrt -lpthread
-% make
-% make test
-% make test-mpi
-</pre>
-<p>
-そのままコレを使う場合は <code>make install</code> しておく.
-</p>
-</div>
-</div>
-<div>
-<h4 id="org7b600054">gtool5: GIT HEAD</h4>
-<div class="outline-text-4" id="text-org7b600054">
-<p>
-<code>configure</code> 周りを全面的に書き替えているので
-よくある変数を指定するだけで良い.
-</p>
-<figure class="highlight"><pre><code class="language-nil" data-lang="nil">% git clone https://www.gfd-dennou.org/library/gtool/git_repos/gtool5.git
-% cd gtool5
-% git submodule update --init
-% ./autogen.sh
-% mkdir build
-% cd build
-% AR=xiar LD=xild \
-  CPP="gcc -E" \
-  CC=mpiicc \
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  FC=mpiifort \
-  FCFLAGS="-fPIC -O3 -xCORE-AVX2 -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  LIBS="-L/usr/local/intel/lib -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec" \
-  ../configure \
-  --prefix=/usr/local/intel \
-  --with-nf-config=/usr/local/intel/bin/nf-config
-% make
-% make test</code></pre></figure>
-<p>
-こちらを使う場合は <code>make install</code> まで行なう.
-</p>
-</div>
-</div>
-</div>
-<div>
-<h3 id="org667b1d64">SPML: v0.8.0</h3>
-<div class="outline-text-3" id="text-org667b1d64">
-</div>
-<div>
-<h4 id="org25081b44">ISPACK: v1</h4>
-<div class="outline-text-4" id="text-org25081b44">
-<pre class="example">
-% wget https://www.gfd-dennou.org/arch/ispack/ispack-1.0.4.tar.gz
-% tar xvf ispack-1.0.4.tar.gz
-% cd ispack-1.0.4
-% vim Mkinclude    # 以下を修正
-FC              = ifort
-FFLAGS          = -fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise -align array64byte
-MPIFC           = mpiifort
-MPIFFLAGS       = $(FFLAGS)
-CC              = mpiicc
-CFLAGS          = -fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise
-CPPFLAGS        = -DDIRECT -DFORMAT -DIEEE -DASCII -DLEN
-SSE             = avx
-# NVCC          = nvcc
-# NVCFLAGS      = -arch=sm_20 -O3
-% make
-% cp libisp.a /usr/local/intel/lib/
-</pre>
-</div>
-</div>
-<div>
-<h4 id="org7e2953ea">SPML: v0.8.0</h4>
-<div class="outline-text-4" id="text-org7e2953ea">
-<p>
-リリースの tar.gz 生成に利用した環境が古い(libtool が古い)ので,
-そのままでは intel compiler に渡す <code>-rpath</code> のフラグが変になる.
-<code>configure</code> 実行前に <code>autoreconf -fi</code> で <code>configure</code> を生成する必要がある.
-</p>
-<pre class="example">
-% wget https://www.gfd-dennou.org/library/spmodel/spml_current.tar.gz
-% tar xvf spml_current.tar.gz
-% cd spml-0.8.0
-% autoreconf -fi
-% AR=xiar LD=xild CPP="gcc -E" \
-  CC=mpiicc \
-  CFLAGS="-fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise -mcmodel=large -I/usr/local/intel/include" \
-  FC=mpiifort \
-  FCFLAGS="-fPIC -O3 -xCORE-AVX2 -qopenmp -prec-div -fp-model precise -mcmodel=large -align array64byte -I/usr/local/intel/include -I${MKLROOT}/include " \
-  LIBS="-L/usr/local/intel/lib -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lsz -lz -laec -L${MKLROOT}/lib/intel64 -lmkl_intel_lp64 -lmkl_intel_thread -lmkl_core -lpthread -lifcore" \
-  ../configure \
-  --prefix=/usr/local/intel \
-  --with-ispack=/usr/local/intel/lib/libisp.a \
-  --with-netcdff=/usr/local/intel/lib/libnetcdff.a \
-  --with-netcdf=/usr/local/intel/lib/libnetcdf.a \
-  --with-gtool5=/usr/local/intel/lib/libgtool.a \
-  --with-mpifc=mpiifort \
-  --with-mpiexec=mpiexec \
-  --with-lapack=${MKLROOT}/lib/intel64/libmkl_lapack95_lp64.a
-% make
-% make test
-</pre>
-<p>
-これを使うなら <code>make install</code> する.
-</p>
-</div>
-</div>
-</div>
-<div>
-<h3 id="orgb7f9c663">
-<span class="todo TODO">TODO</span> SPML: v2 (Git HEAD)</h3>
-<div class="outline-text-3" id="text-orgb7f9c663">
-</div>
-<div>
-<h4 id="org7350e806">ISPACK v3</h4>
-<div class="outline-text-4" id="text-org7350e806">
-</div>
 </div>
 </div>
 </div>
@@ -941,9 +938,9 @@ SSE             = avx
       </span>
       <hr>
       <footer>
-        <p>&copy; 2006-2021
+        <p>&copy; 2006-2026
   <a href="mailto:uwabami@gfd-dennou.org">Youhei SASAKI</a>,
-  Lastupdate: 2021-10-07 08:39:57 +0000
+  Lastupdate: 2026-12-15 11:10:21 +0900
   <br>
   Powered by
   <a href="https://orgmode.org/" rel="noopener" title="Org mode">
