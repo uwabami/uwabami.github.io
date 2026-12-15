@@ -52,7 +52,7 @@
 <nav>
   <ul>
     <li>
-      <a href="/index.html">
+      <a href="/">
         <img src="/assets/img/top.webp"
              alt="About" width="20" height="20"
              id="top">
@@ -106,7 +106,7 @@
         <ul>
           <!-- create crumbs -->
           <li>
-            <a href="/index.html">
+            <a href="/">
               Top
             </a>
           </li>
@@ -124,46 +124,50 @@
           <h1 class="page-title">Icon Symbols Font In Terminal plus</h1>
           <hr>
 <div>
-<h2 id="orgdf296874">Overview</h2>
-<div class="outline-text-2" id="text-orgdf296874">
+<h2 id="orgbb39e2d9">概要</h2>
+<div class="outline-text-2" id="text-orgbb39e2d9">
 <p>
-The <a href="https://github.com/ryanoasis/nerd-fonts/">Nerd fonts</a>, icons font collection provides nice fonts,
-and also, the <a href="https://github.com/domtronn/all-the-icons.el">all-the-icons.el</a> provides great feature.
+アイコンフォント集である <a href="https://github.com/ryanoasis/nerd-fonts/">Nerd fonts</a> は便利なフォントを提供しているし,
+<a href="https://github.com/domtronn/all-the-icons.el">all-the-icons.el</a> も素晴しい機能を提供している.
 </p>
 
 <p>
-But some icon fonts use CJK Compatibility Ideographs area, not Private
-Use Area. see <a href="https://github.com/ryanoasis/nerd-fonts/issues/365">https://github.com/ryanoasis/nerd-fonts/issues/365</a>.
+ただし, 一部のアイコンフォントは私用領域 (Private Use Area) ではなく
+CJK 互換漢字の領域にグリフが配置されている.
+<a href="https://github.com/ryanoasis/nerd-fonts/issues/365">https://github.com/ryanoasis/nerd-fonts/issues/365</a> を参照のこと.
 </p>
 
 <p>
-In this repository, provides
+このリポジトリでは以下を提供している.
 </p>
 <ul class="org-ul">
-<li>Modified version's icon fonts, named <a href="https://github.com/uwabami/all-the-icons-in-terminal/raw/master/dists/isfit-plus.ttf">isfit+</a>.
+<li>アイコンフォントの修正版 <a href="https://github.com/uwabami/all-the-icons-in-terminal/raw/master/dists/isfit-plus.ttf">isfit+</a>.
 <ul class="org-ul">
-<li>Following SIL OFL v1.1, generated fonts renamed <b>isfit+</b>, Icon Symbols Font In Terminal Plus.</li>
+<li>SIL OFL v1.1 に従い, 生成したフォントは <b>isfit+</b> (Icon Symbols Font In Terminal Plus) と改名している.</li>
 </ul>
 </li>
-<li>Dataset of <a href="https://github.com/domtronn/all-the-icons.el">all-the-icons.el</a> to use isfit+.</li>
+<li>isfit+ を使うための <a href="https://github.com/domtronn/all-the-icons.el">all-the-icons.el</a> 用データセット.</li>
 </ul>
 
 <p>
 <a href="https://uwabami.github.io/software/isfit-plus/screenshot.png"><img src="https://uwabami.github.io/software/isfit-plus/screenshot-800x480.webp" width="576" height="360" class="px2"></a>
 </p>
-</div>
-</div>
 
-<div>
-<h2 id="org696eb581">Installation</h2>
-<div class="outline-text-2" id="text-org696eb581">
 <p>
-Get generated <a href="https://github.com/uwabami/all-the-icons-in-terminal/raw/master/dists/isfit-plus.ttf">fonts</a> and install it.
+なお, Nerd Font が更新され, PUA の衝突が解消されたので, 現在はメンテナンスしていない.
+</p>
+</div>
+</div>
+<div>
+<h2 id="org937522fc">インストール</h2>
+<div class="outline-text-2" id="text-org937522fc">
+<p>
+生成済みの<a href="https://github.com/uwabami/all-the-icons-in-terminal/raw/master/dists/isfit-plus.ttf">フォント</a>を取得してインストールする.
 </p>
 
 <p>
-After install these fonts,
-I recommend use <a href="https://framagit.org/steckerhalter/quelpa">quelpa</a> or <a href="https://framagit.org/steckerhalter/quelpa-use-package">quelpa-use-package</a>, such that:
+フォントをインストールしたら,
+<a href="https://framagit.org/steckerhalter/quelpa">quelpa</a> や <a href="https://framagit.org/steckerhalter/quelpa-use-package">quelpa-use-package</a> を使って以下の様に設定するのがお勧め.
 </p>
 <figure class="highlight"><pre><code class="language-emacs-lisp" data-lang="emacs-lisp"><span class="p">(</span><span class="nb">use-package</span> <span class="nv">all-the-icons</span> <span class="ss">:ensure</span> <span class="no">t</span><span class="p">)</span>
 <span class="p">(</span><span class="nb">use-package</span> <span class="nv">all-the-icons-in-terminal</span>
@@ -175,8 +179,8 @@ I recommend use <a href="https://framagit.org/steckerhalter/quelpa">quelpa</a> o
 </div>
 </div>
 <div>
-<h2 id="orgc395e03a">Font sources</h2>
-<div class="outline-text-2" id="text-orgc395e03a">
+<h2 id="orge32e214e">フォントの入手元</h2>
+<div class="outline-text-2" id="text-orge32e214e">
 <table>
 
 
@@ -255,15 +259,15 @@ I recommend use <a href="https://framagit.org/steckerhalter/quelpa">quelpa</a> o
 </div>
 </div>
 <div>
-<h2 id="org63b1f326">Mapping</h2>
-<div class="outline-text-2" id="text-org63b1f326">
+<h2 id="org446b4e36">割り当て</h2>
+<div class="outline-text-2" id="text-org446b4e36">
 <p>
 @see <a href="https://github.com/ryanoasis/nerd-fonts/issues/365">https://github.com/ryanoasis/nerd-fonts/issues/365</a>
 </p>
 
 <p>
-Following plan2 of above issue,
-<b>the difference form Nerd fonts is the range of Material icon's</b>.
+上記 issue の plan2 に従っている.
+<b>Nerd fonts との違いは Material アイコンの割り当て範囲である</b>.
 </p>
 <table>
 
@@ -401,21 +405,20 @@ Following plan2 of above issue,
 </div>
 </div>
 <div>
-<h2 id="org3f242620">License, Important Notice/Disclaimer</h2>
-<div class="outline-text-2" id="text-org3f242620">
+<h2 id="orgfabcf582">ライセンス, 注意事項/免責</h2>
+<div class="outline-text-2" id="text-orgfabcf582">
 <p>
-All Code: MIT/X11
-Font: SIL OFL v1.1
+コード: MIT/X11
+フォント: SIL OFL v1.1
 </p>
 
 <p>
-All icons representing commercial companies are trademarks of their
-respective owners. The use of these trademarks does not indicate
-endorsement of the trademark holder by me, nor vice versa.
+企業を表すアイコンは全てそれぞれの所有者の商標である.
+これらの商標の使用は, 私が商標所有者を推奨すること, またはその逆を意味するものではない.
 </p>
 
 <p>
-If you find any bugs, please report me. <b>Do not send upstream</b>.
+バグを見つけたら私に報告して欲しい. <b>上流には報告しないこと</b>.
 </p>
 
 <p>
@@ -424,8 +427,8 @@ Enjoy!
 </div>
 </div>
 <div>
-<h2 id="org5a0496cc">Ref.</h2>
-<div class="outline-text-2" id="text-org5a0496cc">
+<h2 id="org60d6403a">参考</h2>
+<div class="outline-text-2" id="text-org60d6403a">
 <ul class="org-ul">
 <li><a href="https://github.com/sebastiencs/icons-in-terminal">icons-in-terminal</a></li>
 <li><a href="https://github.com/domtronn/all-the-icons.el">all-the-icons.el</a></li>
